@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sweet Account Sign-Up</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://wallpaperaccess.com/full/11941884.png') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .signup-container {
+            background: rgba(255, 240, 248, 0.80);
+            padding: 35px;
+            width: 360px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+            text-align: center;
+        }
+
+        .signup-container h2 {
+            margin-bottom: 25px;
+            color: #d63384;
+            font-family: 'Comic Neue', cursive;
+            font-weight: 700;
+            font-size: 28px;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border-radius: 15px;
+            border: 2px solid #ffc2dd;
+            outline: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .input-field:focus {
+            border-color: #ff69b4;
+            background-color: #fff8fc;
+        }
+
+        .create-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 20px;
+            background: #ff85c1;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .create-btn:hover {
+            background: #ff5ca8;
+            transform: scale(1.03);
+        }
+
+        #message-box {
+            margin-top: 18px;
+            font-size: 14px;
+            min-height: 20px;
+        }
+       /* Error in input field */
+        .error {
+            color: #c9184a;
+            font-weight: bold;
+        }
+      /* Successfully signed up */
+        .success {
+            color: #2a9d8f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+
+<body>
+<!-- Sign Up Box -->
+    <div class="signup-container">
+        <h2> Sign Up!</h2>
+
+        <div>
+            <input type="text" id="userInput" class="input-field" placeholder="Enter username">
+            <input type="password" id="passInput" class="input-field" placeholder="Enter password">
+            <button py-click="validate_account" class="create-btn">Sign Up</button>
+        </div>
+
+        <div id="message-box"></div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
